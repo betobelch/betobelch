@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://any.bittracos.workers.dev"><img src="assets/farol-apresentacao.svg" width="100%" alt="Animação no estilo do Farol: uma ilha escura se abre e mostra projetos sendo construídos (Lia, Farol e Barro Vivo), as ferramentas que uso e os 8 projetos do portfólio."></a>
+</p>
+
 ## Oi, eu sou o Roberto 👋
 
 Desenvolvedor web e de software em São Paulo, à frente do **[Bit & Traço](https://any.bittracos.workers.dev)**.
